@@ -55,6 +55,7 @@
     "release:npm:preflight": "node scripts/corehub-cli-npm-release-check.mjs --local",
     "seed:production": "node scripts/corehub-production-seed.mjs",
     "serve": "node src/server.mjs",
+    "sync:monorepo": "node scripts/sync-monorepo-catalog.mjs",
     "smoke:audit-alert-pipeline": "node scripts/smoke-audit-alert-pipeline.mjs",
     "smoke:admin-ui": "node scripts/smoke-admin-ui.mjs",
     "smoke:local-publish": "node scripts/smoke-local-publish.mjs",

@@ -139,7 +139,10 @@ for (const entry of entries) {
     assert.equal(createHash("sha256").update(bytes).digest("hex"), artifact.sha256);
   }
 }
-assert.equal(catalog.list({ kind: "skill" }).length, 1);
+assert.ok(catalog.list({ kind: "skill" }).length >= 54);
+assert.ok(catalog.list({ kind: "plugin" }).length >= 67);
+assert.ok(catalog.list({ kind: "provider" }).length >= 49);
+assert.ok(catalog.list({ kind: "channel" }).length >= 23);
 assert.equal(catalog.list({ verifiedOnly: true }).length, entries.length);
 assert.equal(catalog.listPublishers().length, 1);
 assert.equal(catalog.findPublisher("coreblow").entries.length, entries.length);
